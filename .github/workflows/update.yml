@@ -27,7 +27,10 @@ jobs:
           mkdir "$RUNNER_TEMP/new"
           grep -v '^ *\(#\|$\)' sources.txt | while read -r repo; do
             dir=$(mktemp -d)
-            gh release download -R "$repo" -p '*.deb' -D "$dir"
+            if ! gh release download -R "$repo" -p '*.deb' -D "$dir"; then
+              echo "::warning::$repo has no .deb in its latest release"
+              continue
+            fi
             for deb in "$dir"/*.deb; do
               name="$(dpkg-deb -f "$deb" Package)_$(dpkg-deb -f "$deb" Version)_$(dpkg-deb -f "$deb" Architecture).deb"
               if [ ! -e "pool/$name" ]; then mv "$deb" "$RUNNER_TEMP/new/$name"; echo "new: $name"; fi
@@ -40,6 +43,7 @@ jobs:
         env:
           APT_SIGNING_KEY: ${{ secrets.APT_SIGNING_KEY }}
         run: |
+          sudo apt-get update -q && sudo apt-get install -yq apt-utils
           echo "$APT_SIGNING_KEY" | gpg --batch --quiet --import
           find "$RUNNER_TEMP/new" -name '*.deb' -exec ./update.sh {} +
           if [ -z "$FOUND" ]; then ./update.sh; fi
@@ -47,5 +51,6 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add pool dists dqfc.gpg
           git commit -qm "Update packages" -m "$(ls "$RUNNER_TEMP/new")"
+          git pull -q --rebase # in case sources.txt changed meanwhile
           git push -q
           gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

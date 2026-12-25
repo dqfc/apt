@@ -21,9 +21,16 @@ sudo apt update
 sudo rm /etc/apt/sources.list.d/dqfc.list /etc/apt/keyrings/dqfc.gpg
 ```
 
-## How it works
+## Adding an app
 
-Every hour, a [workflow](https://github.com/dqfc/apt/blob/main/.github/workflows/update.yml) adds the
-`.deb` files from the latest release of each repository in
-[sources.txt](https://github.com/dqfc/apt/blob/main/sources.txt), and signs the package list with the
-`APT_SIGNING_KEY` secret. To add a release straight away, run the workflow from the Actions tab.
+Don't add packages, lists or signatures by hand: the workflow makes them, and there can only be one
+set for the whole repository.
+
+1. Attach the app's `.deb` (`amd64` or `all`) to a GitHub release in its own public repository.
+2. Add that repository, as `owner/name`, on a new line in
+   [sources.txt](https://github.com/dqfc/apt/blob/main/sources.txt).
+3. Add it to the table above.
+
+Pushing `sources.txt` adds the package within a minute or two. After that, the
+[workflow](https://github.com/dqfc/apt/blob/main/.github/workflows/update.yml) checks every hour for
+new releases. To add one straight away, run the workflow from the Actions tab.
