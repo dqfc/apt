@@ -13,6 +13,7 @@ sudo apt update
 | Install | What it is |
 |:--|:--|
 | `sudo apt install micbogle` | [Micbogle](https://dqfc.github.io/micbogle/): use your phone as a microphone on your computer |
+| `sudo apt install orchard` | [Orchard](https://dqfc.github.io/Orchard/): manage the music, movies and TV shows on a click-wheel iPod. Needs Ubuntu 24.04 or Debian 13 or newer |
 
 ## Remove it
 
