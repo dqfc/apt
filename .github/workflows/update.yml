@@ -1,0 +1,51 @@
+name: Update
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  push:
+    branches: [main]
+    paths: [sources.txt, update.sh, .github/workflows/update.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write # to rebuild the website afterwards
+
+concurrency: update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Get new packages
+        run: |
+          mkdir "$RUNNER_TEMP/new"
+          grep -v '^ *\(#\|$\)' sources.txt | while read -r repo; do
+            dir=$(mktemp -d)
+            gh release download -R "$repo" -p '*.deb' -D "$dir"
+            for deb in "$dir"/*.deb; do
+              name="$(dpkg-deb -f "$deb" Package)_$(dpkg-deb -f "$deb" Version)_$(dpkg-deb -f "$deb" Architecture).deb"
+              if [ ! -e "pool/$name" ]; then mv "$deb" "$RUNNER_TEMP/new/$name"; echo "new: $name"; fi
+            done
+          done
+          if [ -n "$(ls "$RUNNER_TEMP/new")" ]; then echo FOUND=1 >> "$GITHUB_ENV"; else echo 'Nothing new'; fi
+
+      - name: Add them
+        if: env.FOUND || github.event_name != 'schedule'
+        env:
+          APT_SIGNING_KEY: ${{ secrets.APT_SIGNING_KEY }}
+        run: |
+          echo "$APT_SIGNING_KEY" | gpg --batch --quiet --import
+          find "$RUNNER_TEMP/new" -name '*.deb' -exec ./update.sh {} +
+          if [ -z "$FOUND" ]; then ./update.sh; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add pool dists dqfc.gpg
+          git commit -qm "Update packages" -m "$(ls "$RUNNER_TEMP/new")"
+          git push -q
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

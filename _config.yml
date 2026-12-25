@@ -1,0 +1,5 @@
+title: dqfc apt repository
+description: Linux packages for Debian, Ubuntu and Linux Mint
+theme: jekyll-theme-hacker
+show_downloads: false
+exclude: [update.sh, sources.txt]
