@@ -5,35 +5,35 @@ Acquire-By-Hash: yes
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Fri, 25 Dec 2026 01:27:39 +0000
+Date: Fri, 25 Dec 2026 01:28:31 +0000
 Label: dqfc
 Origin: dqfc
 Suite: stable
 MD5Sum:
- 66b4d301fe90d6708bdc40784146df2b             2988 main/binary-amd64/Packages
- 9c14aad2e16e61f65b32a683f1794fcf             1541 main/binary-amd64/Packages.gz
+ 0b632a98cc92c2564a7046e640561b7c             3731 main/binary-amd64/Packages
+ 8e38920d4d47c5ac9a11db86a7b494f5             1735 main/binary-amd64/Packages.gz
 SHA1:
- 0d3590106608f456b5048d841d79e81f6ad5028f             2988 main/binary-amd64/Packages
- a449eee07b716397b9f1503346a907f036203fdb             1541 main/binary-amd64/Packages.gz
+ a76459b7d91cf8ac694fbb52b3a12efa88be8a40             3731 main/binary-amd64/Packages
+ 11183b9aba192bc33ea66d406ec66a6161861dd4             1735 main/binary-amd64/Packages.gz
 SHA256:
- c84b1a24ca7e7d98ee65cf55f38b6532b9ad80b012bf8c4d0034de7c93755298             2988 main/binary-amd64/Packages
- db2d011c51fdcbb379ecb42c8dfd26c4146e438704052d4f4fb7587a0b8d54b4             1541 main/binary-amd64/Packages.gz
+ 2b17461987a9c7d8aa30f93bb998f04c028296385baaca6dac214704340eb389             3731 main/binary-amd64/Packages
+ ea2af168ae81cd41178e8208cb93e11881d0deed8db2047c97cc11c13ec88b43             1735 main/binary-amd64/Packages.gz
 SHA512:
- 11bedd67f8afba75475ab46b483a5db86c13ce70de945f8eb17320bdb2da354eb93bc0db7ff7dc51e5a77e89a387e9bbecc313c0e0f2a480525bac46c0317b46             2988 main/binary-amd64/Packages
- 36d70027c8985ecbea82e03c9efb8d661aa7286fa4a9b89cce923cfd62d2d3c3990e9208efba96c8bfb585e363648278381c039a2a30e615fbcae813936c9ef0             1541 main/binary-amd64/Packages.gz
+ 3766dc63d8763f7a1059ce50f901bc780af3dace07ed00045b8c3c7c2338c5ac5f2b1f6af364a11a20256599bc4aaddd1c85b11cb73535900be27484c877a92a             3731 main/binary-amd64/Packages
+ 929181582d909c8c102f2c0b97be6f433e74e9d770d5591c36c0d7778138ed02d74ee1bcf6dc84233771a906d654578f87c709f1569dd0264741189d150119f5             1735 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEymOqiOQa1SLUvc0PGUc7BO48xe4FAmstxosACgkQGUc7BO48
-xe7mJw//YoD0kZRk796aZvDRnYt2mEuNulYcr6oAgN7PBjMHu0vAXONKJ4HRSbhH
-L4J4TYdf/3xkzvEipYcKdyRrCxTtny+X3B5tLG0DfCzwIZSpD0CIovTTi8t2KRDb
-0HlIC4X9tcSsmjGNkAAULxL8WGfOBX3xhjv6pR/+pZODTe0myKr8aiKj8RPejeV0
-uhNAKtGlvfJgh5J2MHQSGqLxPnQ6TwkEtCWYTFuSBg4G44ZaEOp04g8o+uOSXtBY
-peJ9ny1X/suj1BibXW/ZVm380UWNnN8I+viupaGL9AYVRgOiKKA70yRzdn8wXM/R
-hdSq191EmivbNhsXWTJeicHb2pkGXX/12kW54M/Nu64P0sJc8nS3S23y8jj0ZT9y
-fiHa3TBwRRhcXFY33b+aQBtWm3oN0Yigyr5PQzv5Jb/iE3YH7nzmIIm7Lbat7HFH
-G4iPVZfuuswT8+ag5vGw/LEv9gt1t7nZb5AQRlN4AjyL8viDa04sgY8L4PasBMfo
-hIWhB08R9bjz4mpmsR7/Y91WyUtcKdAeQmPhM+rbJp4+HMTbH/l0k/f2jU/1pw8P
-h4nU3ZJ3VbxJZmdNnGOw9A0Yn6B0ROsf6QReMCBrgEp5Bu9K3grjHCz4vcTK7uQO
-iCDbsr4+tLN+76eUsS6ATXY8GNn+iAIiNYl5zSUc9r6yRa/eo3E=
-=2fHV
+iQIzBAEBCgAdFiEEymOqiOQa1SLUvc0PGUc7BO48xe4FAmstxr8ACgkQGUc7BO48
+xe4vIw/8CI2J30H1CpSax2qBjKmNP6D0kAfqhS/KiKlDeq7Wm3FiVub634ewegYm
+Q7bjktwgnOYRsQkQ5pR8weWXLPbvQDg9BRPMjc/hGbVhDz4lwFciB5gEQp0tKxSm
+iSuGaRjGhUDRFyqBSnlkaSZwoqlYL6Gupw/Ux1opPUCyIQu/DxvIVSYy65d3sgHV
+GX4mShOfSN9uWt5ddd7yY0n0X4+zqXnyMrfk4ddGBczU8RzYXwZq2PakxR+hBCxY
+NPHwzRaIgQgOeSR+ip+Y4pwkFAulXzCMiL3FFJ0n7EnGeoBRm7UivggrTzjNFy9M
+4BLyua2FASVxYA8DBGXSB3d1p4xTfBHV/pZh2aGadUtHx/0QUqGyaxNziy34UKx0
+eRdqXSN+oPq/xNhpv5RycsgKpxt91C7KzOpsnJG4bFbk9KkCUGYTrfpym/FUh0Qd
+vOIgmsjXaxnw5GBhVs6d2gVqIdptrv9ZaYAF/BM242jTtjLqDucXmqb8oGUWUIA0
+drzIzuTmR8qnheRM9U4sKafx9QqYQFHeuG7QgKT4UCj2NkYeNqou36pzeYiA3+x8
+q6gBTjdnjdamCkyiEeqZ4lOUQ+EXUVtlMzGS9xVCETj5EoDkFg2r5It2nWsgeh2V
+q5riQJpB/9GGNLM7ECcE7ISiInf7bX5CVT57kjpvIJ3Wal4TYy8=
+=0TjF
 -----END PGP SIGNATURE-----
