@@ -14,6 +14,7 @@ sudo apt update
 |:--|:--|
 | `sudo apt install micbogle` | [Micbogle](https://dqfc.github.io/micbogle/): use your phone as a microphone on your computer |
 | `sudo apt install orchard` | [Orchard](https://dqfc.github.io/Orchard/): manage the music, movies and TV shows on a click-wheel iPod. Needs Ubuntu 24.04 or Debian 13 or newer |
+| `sudo apt install lavendertracker` | [Lavender Tracker](https://dqfc.github.io/lavendertracker/): make music by filling in a grid, with a program that explains itself |
 
 ## Remove it
 
