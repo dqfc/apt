@@ -1,0 +1,20 @@
+Acquire-By-Hash: yes
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Fri, 25 Dec 2026 00:39:01 +0000
+Label: dqfc
+Origin: dqfc
+Suite: stable
+MD5Sum:
+ db3f23966408b6c34580f7b9338308ea             1815 main/binary-amd64/Packages
+ 252a8a53dab8679f7d708d91558dbdb2             1036 main/binary-amd64/Packages.gz
+SHA1:
+ 82b63ecc8942616540befea007d3ce305c28a1ad             1815 main/binary-amd64/Packages
+ e9d0570537215196c0853e041d86e4bf151fab5b             1036 main/binary-amd64/Packages.gz
+SHA256:
+ 322b5004bf5146a212b726949d7c8a64ef51ca390231260b2e55133d4b646219             1815 main/binary-amd64/Packages
+ e5018ce7f3bb839fd94a06a97695dea136867e6eee889ec67ff8e7f2e1d40833             1036 main/binary-amd64/Packages.gz
+SHA512:
+ 90dc9d0e7794a8003eb1bfe92e6108d3db2065a63182dcf2ab7377871a189eb0dfc99417b8e0557a688074a427b8ff90f7f9ec924a47471c91b55741ed53f849             1815 main/binary-amd64/Packages
+ e4e5cbe3a8b13720866c6247cacae9155a75c1dbcf16017b2194df2ec6bcb49b13adde9182987cbd8cf153c7eba322caa6f82b5a15c1b1106ee81d97c5b180b7             1036 main/binary-amd64/Packages.gz

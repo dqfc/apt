@@ -1,0 +1,39 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Acquire-By-Hash: yes
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Fri, 25 Dec 2026 00:39:01 +0000
+Label: dqfc
+Origin: dqfc
+Suite: stable
+MD5Sum:
+ db3f23966408b6c34580f7b9338308ea             1815 main/binary-amd64/Packages
+ 252a8a53dab8679f7d708d91558dbdb2             1036 main/binary-amd64/Packages.gz
+SHA1:
+ 82b63ecc8942616540befea007d3ce305c28a1ad             1815 main/binary-amd64/Packages
+ e9d0570537215196c0853e041d86e4bf151fab5b             1036 main/binary-amd64/Packages.gz
+SHA256:
+ 322b5004bf5146a212b726949d7c8a64ef51ca390231260b2e55133d4b646219             1815 main/binary-amd64/Packages
+ e5018ce7f3bb839fd94a06a97695dea136867e6eee889ec67ff8e7f2e1d40833             1036 main/binary-amd64/Packages.gz
+SHA512:
+ 90dc9d0e7794a8003eb1bfe92e6108d3db2065a63182dcf2ab7377871a189eb0dfc99417b8e0557a688074a427b8ff90f7f9ec924a47471c91b55741ed53f849             1815 main/binary-amd64/Packages
+ e4e5cbe3a8b13720866c6247cacae9155a75c1dbcf16017b2194df2ec6bcb49b13adde9182987cbd8cf153c7eba322caa6f82b5a15c1b1106ee81d97c5b180b7             1036 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEymOqiOQa1SLUvc0PGUc7BO48xe4FAmstuyUACgkQGUc7BO48
+xe47sQ/8ClxClX8xvTI+zCEu1J8ZD5MrN9Ap1/AXO2ZnWk8SQjdIKnM0gj2fwPEC
+cn399wXhOMMKu9+O1EzNQ3ZMi+p45NgXonB0cgtmkC17IBLO4iggdsbyU2CZvg07
++0ALu//C2v4tw5qAZCFF54/j3X6d5xeg8vbNNCsn5Xtu9/ZQJANbX9Wnj4YkMfSj
+7ZA2xIfzKxr0QJbU1CnSLRYKTch12Vv6Okfb3grfGwbjrFjEFk2RtgoTypFN5uLo
+ehAZ+bzDsHn5WBQkVOub++kjpOTwZyhUg37JfQ+p4HZSQWYg0gYF4xvX+ZCNgNOW
+8r9l0H2A1lGDUr0G45fSYi54ucDSAxePBKbz/l/zAEpSDJuiLUbAVd/m5FrafmdO
+QLhwRVvEWfoqWc3MkI/EVS8EloMS7q/DZMlBwmyG4Duxn1jBeuyTiZfGzdpcFdOW
+jTcVdEqyMb3wdMGxPqdXzdGp7yyFqpRcUexT2csdQyYrfAoet3llg6YGu9oqVIY2
+lC9PA2c0t+WK7J131M1QbfEGAqBy9aFTn9Lk+eXtOw9a1QWnY6EVY8n/ZGzsJ7Yp
+QXRXMDOe5voQ+xdGJjfVT9dXt8pd9Np32pyg9oMLKkX8ZimIELYpZJ3s8RlARt7+
++2n63pRWpacHsuqrErjNzDQsrudLdKiwPGlTlPfX24GSg9w5gpk=
+=H+IH
+-----END PGP SIGNATURE-----
