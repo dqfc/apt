@@ -1,0 +1,151 @@
+Package: bro-app
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Maintainer: bro
+Installed-Size: 18842
+Depends: gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-pipewire, libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/bro-app_0.1.0_amd64.deb
+Size: 8180004
+MD5sum: 0f180f744d32dc76bc701f83ac37916e
+SHA1: ea15efbf35c8653e7bac435e39a9457403b78cdf
+SHA256: c825004368f2dfc1e2e13f81c16a61ba9e813cc3c1745937c9e886849c264f9b
+SHA512: 93ee305ec67f25f4f8ac0c335db633913a4dd1260b90e30494c220ee5d53814a5426302ad933d7258dab1d112d3658992a91d3e15949210653920fc4a3228398
+Description: Chat, calls and screen sharing
+ (none)
+
+Package: bro-app
+Architecture: amd64
+Version: 0.1.1
+Priority: optional
+Section: net
+Maintainer: dqfc
+Installed-Size: 18843
+Depends: libc6 (>= 2.35), gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-pipewire, libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/bro-app_0.1.1_amd64.deb
+Size: 8180098
+MD5sum: ea231c2956791ec11cd417b9272f7399
+SHA1: 4c8d0547c60680315ce1beb6c92d6c60db205e87
+SHA256: 24b13cddfc8a34643e532416bb60629eb704fc3701c8afb02c0963495192d7a4
+SHA512: 5cdb89665ad17623c14d433bd687597e78c632b1ddbc9072e6db14806b452af9b347974478c3a82f6185b1e6f60479660a4c9e7a3918ac6d40b6e0ee6d51a66e
+Homepage: https://github.com/dqfc/bro-app
+Description: Chat, calls and screen sharing
+ Bro app is chat, voice and video calls, and screen sharing for a small group.
+
+Package: bro-app
+Architecture: amd64
+Version: 0.1.2
+Priority: optional
+Section: net
+Maintainer: dqfc
+Installed-Size: 19091
+Depends: libc6 (>= 2.35), ca-certificates, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-pipewire, libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/bro-app_0.1.2_amd64.deb
+Size: 8434314
+MD5sum: d64f3c8226e9ca3bd4617fa5b68c5d0c
+SHA1: 48fd510322f5c92a34d071d1ea09bab34deffa22
+SHA256: a53d99568bb60edfad32221e702bb8f38301d9c1a91c77185b257f12e5a992ff
+SHA512: f118a949277eefd7c8209a9baa5df8f28c22c7fcd70418379aba1bca81787ebde6bc427ad505f1798028cddfdef35c04271ae510ee21e32932f10cc99c15b421
+Homepage: https://github.com/dqfc/bro-app
+Description: Chat, calls and screen sharing
+ Bro app is chat, voice and video calls, and screen sharing for a small group.
+
+Package: bro-app
+Architecture: amd64
+Version: 0.2.0
+Priority: optional
+Section: net
+Maintainer: dqfc
+Installed-Size: 19087
+Depends: libc6 (>= 2.35), ca-certificates, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-pipewire, libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/bro-app_0.2.0_amd64.deb
+Size: 8431272
+MD5sum: 39a6fbe1e4d415675893af6ae368f426
+SHA1: 2a3eda0e06d7a5c73cebb1c2f5f5385d69d752af
+SHA256: d8a1360c6c778905562ec5c70c5c0574eb5b7e986ca10f9f86a40dc51ae7b4ef
+SHA512: f882dd877ff5b3310cb817f38ef2260edf72855550c69724214c4b79c27e8bb53a043215b3d6da7d12c9a8d4fb1e3d26ce07e98d88a58bd4512939d25d314e0e
+Homepage: https://github.com/dqfc/bro-app
+Description: Chat, calls and screen sharing
+ Bro app is chat, voice and video calls, and screen sharing for a small group.
+
+Package: lavendertracker
+Architecture: amd64
+Version: 1.1.0
+Priority: optional
+Section: sound
+Maintainer: dqfc <dqfc@users.noreply.github.com>
+Installed-Size: 17446
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.14.1) | libqt5gui5-gles (>= 5.14.1), libqt5widgets5 (>= 5.14.1), libstdc++6 (>= 11)
+Recommends: libpulse0, ffmpeg
+Filename: pool/lavendertracker_1.1.0_amd64.deb
+Size: 13085770
+MD5sum: c679165f1b338d4c4f8c57fd9d77e146
+SHA1: 814bd147adc83d5f7101cb7559de4a575bc4e5d0
+SHA256: fab181944a9b37b4270674dd21375234009d9ce3ce92308179b152b237cb3ff8
+SHA512: 9edbf7dc477073237853b8f1ae6b5d598d4d2840e262fce5917f655853904b3e632ddb05d52f7a46c9292dc87591ead71b0c95f0dd44ceff40d23001b92247db
+Homepage: https://github.com/dqfc/lavendertracker
+Description: music tracker that explains itself
+ Lavender Tracker is a music tracker in the style of Impulse Tracker, Schism
+ Tracker and OpenMPT, made for people who have never used one. You write music
+ by filling in a grid, one note at a time.
+ .
+ It comes with a guided tour, a manual, a library of ready-made sounds and
+ demo songs. It opens .it, .xm, .s3m and .mod files and exports WAV.
+
+Package: micbogle
+Architecture: amd64
+Version: 1.1.0
+Priority: optional
+Section: sound
+Maintainer: dqfc <dqfc@users.noreply.github.com>
+Depends: libc6 (>= 2.34), libpulse0, libgtk-3-0 | libgtk-3-0t64
+Filename: pool/micbogle_1.1.0_amd64.deb
+Size: 1003810
+MD5sum: 55ff8469fd9716d9fe633e20645c9015
+SHA1: 4f5e84bea646bf2bf079e5fd53cd057c839f9d4d
+SHA256: f50d22151ba37b603a17419487aa2dfaa3fd183b4b6eb8b9e72d9ed1f853ecf8
+SHA512: 15141628e0ba0433fb667e54350cba5fe925828b8ee72b812e2cd4dfb4cccce57d604de886cd8a5977def615a15ff5fb4d7b641a9b8dcfa158f7417f0298f7e3
+Homepage: https://github.com/dqfc/micbogle
+Description: Use your phone as a microphone
+ Receives the microphone of a phone running Micbogle and offers it to other
+ programs as a microphone.
+
+Package: micbogle
+Architecture: amd64
+Version: 1.1.1
+Priority: optional
+Section: sound
+Maintainer: dqfc <dqfc@users.noreply.github.com>
+Depends: libc6 (>= 2.34), libpulse0, libgtk-3-0 | libgtk-3-0t64
+Filename: pool/micbogle_1.1.1_amd64.deb
+Size: 1003806
+MD5sum: 80c2c50dcfab65f568d04b421d7707e8
+SHA1: afb0762aff5c65db14098e27f747d5a86283d0f4
+SHA256: 6790d3c989db785a5929450fa774c5ebf1853d0e69e16267bfaee5706f707f2a
+SHA512: c8b1e5e980846c2649b31b39a984702bcb69067552f9ca2ee6fbb2ecd4e6b1aa1b74d0d22e8999097fe3594f2a27ab1102b0368d0aabe507187e0da5a271d134
+Homepage: https://github.com/dqfc/micbogle
+Description: Use your phone as a microphone
+ Receives the microphone of a phone running Micbogle and offers it to other
+ programs as a microphone.
+
+Package: orchard
+Architecture: amd64
+Version: 1.0.1
+Priority: optional
+Section: sound
+Maintainer: Orchard <noreply@github.com>
+Installed-Size: 984
+Depends: python3 (>= 3.10), python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-4.0, python3-pil, python3-mutagen, ffmpeg, libglib2.0-0t64 | libglib2.0-0, libgdk-pixbuf-2.0-0, zlib1g, libgtk-4-media-gstreamer, gstreamer1.0-plugins-good, gstreamer1.0-libav
+Recommends: gir1.2-secret-1, udisks2
+Filename: pool/orchard_1.0.1_amd64.deb
+Size: 292530
+MD5sum: eb62e13176b7088ffc9641fbbdda43a4
+SHA1: bd753f7019c4275bf074485760756aae9ccef54b
+SHA256: 85b1a5380468c982f67b78efc7880f40835acb26bf99862a6cd4c04f67ece709
+SHA512: 1a31932eac8daf8e5b05dcddc441500f557fc0b22fb6fb1b4dac420cd9d8c01d1813c286e6b0f4571bd970ace0d5b4f3468ce086430d33ca9aa86cb79813680a
+Homepage: https://github.com/dqfc/Orchard
+Description: iPod manager for music, movies and TV shows
+ A GTK 4 app for the iPod classic and other click-wheel iPods: music, video
+ (with automatic conversion), playlists, photos, notes, Last.fm scrobbling
+ and TheTVDB episode info.
+
