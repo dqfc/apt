@@ -1,3 +1,19 @@
+Package: bro-app
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Maintainer: bro
+Installed-Size: 18842
+Depends: gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-pipewire, libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/bro-app_0.1.0_amd64.deb
+Size: 8180004
+MD5sum: 0f180f744d32dc76bc701f83ac37916e
+SHA1: ea15efbf35c8653e7bac435e39a9457403b78cdf
+SHA256: c825004368f2dfc1e2e13f81c16a61ba9e813cc3c1745937c9e886849c264f9b
+SHA512: 93ee305ec67f25f4f8ac0c335db633913a4dd1260b90e30494c220ee5d53814a5426302ad933d7258dab1d112d3658992a91d3e15949210653920fc4a3228398
+Description: Chat, calls and screen sharing
+ (none)
+
 Package: lavendertracker
 Architecture: amd64
 Version: 1.1.0

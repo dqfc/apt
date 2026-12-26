@@ -2,19 +2,19 @@ Acquire-By-Hash: yes
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Fri, 25 Dec 2026 01:28:31 +0000
+Date: Sat, 26 Dec 2026 05:23:12 +0000
 Label: dqfc
 Origin: dqfc
 Suite: stable
 MD5Sum:
- 0b632a98cc92c2564a7046e640561b7c             3731 main/binary-amd64/Packages
- 8e38920d4d47c5ac9a11db86a7b494f5             1735 main/binary-amd64/Packages.gz
+ cb2ea84fcd81293a4c3f8a456c136cbe             4361 main/binary-amd64/Packages
+ 4817b1fc5779bd5841626b832fc94acf             2009 main/binary-amd64/Packages.gz
 SHA1:
- a76459b7d91cf8ac694fbb52b3a12efa88be8a40             3731 main/binary-amd64/Packages
- 11183b9aba192bc33ea66d406ec66a6161861dd4             1735 main/binary-amd64/Packages.gz
+ 181d6cd44acc0b700212de008e34197007c0f2cb             4361 main/binary-amd64/Packages
+ a50cb0a8ad53269577573dceeb2af9339882c2bc             2009 main/binary-amd64/Packages.gz
 SHA256:
- 2b17461987a9c7d8aa30f93bb998f04c028296385baaca6dac214704340eb389             3731 main/binary-amd64/Packages
- ea2af168ae81cd41178e8208cb93e11881d0deed8db2047c97cc11c13ec88b43             1735 main/binary-amd64/Packages.gz
+ 1dff3d4cfb0da5162c32fd630f4e73987ff7a3cd70e545d3c23cffdf31487036             4361 main/binary-amd64/Packages
+ 54d93cf14eaaecf1ae340c257bb3601bb33b7f62afbf2678f4e811deff24aeee             2009 main/binary-amd64/Packages.gz
 SHA512:
- 3766dc63d8763f7a1059ce50f901bc780af3dace07ed00045b8c3c7c2338c5ac5f2b1f6af364a11a20256599bc4aaddd1c85b11cb73535900be27484c877a92a             3731 main/binary-amd64/Packages
- 929181582d909c8c102f2c0b97be6f433e74e9d770d5591c36c0d7778138ed02d74ee1bcf6dc84233771a906d654578f87c709f1569dd0264741189d150119f5             1735 main/binary-amd64/Packages.gz
+ 35e644308332ca2be9cf374c058dd9553109cf7a3cc2501628711c515e95f8c42c8b908f8678a5757612139c7e2719b8b779311ca7a873acf9fb31eba271fa09             4361 main/binary-amd64/Packages
+ 003cef754c8b7ce405908b7b2654b5ac15ca8bc3b4f8ccc41f82478891b796d2acc7c9b849d90ebdadf98c55804f3a39e1938b74cab2b05857b3fff986ab2835             2009 main/binary-amd64/Packages.gz
