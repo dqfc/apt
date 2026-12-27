@@ -2,19 +2,19 @@ Acquire-By-Hash: yes
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Sun, 27 Dec 2026 04:26:36 +0000
+Date: Sun, 27 Dec 2026 05:37:38 +0000
 Label: dqfc
 Origin: dqfc
 Suite: stable
 MD5Sum:
- b7933790b4297c394ac19474ddbd3e41             9881 main/binary-amd64/Packages
- 0b895c4bcb909a3cbd816319b38184b6             3425 main/binary-amd64/Packages.gz
+ c633f17dacf272f56621424a093c321a            10672 main/binary-amd64/Packages
+ 608ca60638cce2576de4016e04204843             3611 main/binary-amd64/Packages.gz
 SHA1:
- 2314e1ac317b339203385067a2da1cc8394ce3c6             9881 main/binary-amd64/Packages
- 07d2aaf428b79c777cf8030afe907f647addbc08             3425 main/binary-amd64/Packages.gz
+ 71f241fc48d296b5abb98477698b875a7ea80c3c            10672 main/binary-amd64/Packages
+ 9b592ad79446c29dbd5bf6de58caa8a969e0032a             3611 main/binary-amd64/Packages.gz
 SHA256:
- ef10629a799c03955ef6d1a679da1338cfa7313a4245a6c60844a97c3156b707             9881 main/binary-amd64/Packages
- 6bb21f739002fe39b04d8cf7499bf35952ddf04ffc2ca5d5b54c7b03bed0d7e1             3425 main/binary-amd64/Packages.gz
+ d975205be836999ba70139bffc1ea4a07cb30137887ccd08fb1b06406a12c3ba            10672 main/binary-amd64/Packages
+ 074b16dceb81a7b5bfb67711196fe56948fb753ef4cc72111ec94397ff212502             3611 main/binary-amd64/Packages.gz
 SHA512:
- 2a8613e5b47b576b176473803875ef8288a42aa2fe404688d94048ed489bd923224d31c80273e14a55c4d698db2f487bb124e9bb5386a9791bb0c821a45b8d72             9881 main/binary-amd64/Packages
- efe14113383bca9afea5def4ccc78b1173acd76528d04b575c4cbff96e0b0f379ac3096ebb28cbecc9110222c3e6aee306f254fd472cb460a3630511f0174b73             3425 main/binary-amd64/Packages.gz
+ 36baa8248eba7bb2c97d34be5ef11fb498fbc3a46f05f2d77b01fb71f9649c85da2e0087265606d078bae2882ce0d5d9ca70087c614feeb929135ac58765bd09            10672 main/binary-amd64/Packages
+ b91521b47c51cbfda58eb08cddebe803eaefe83a20e71dfbc9aa3963faa44dc4534df15055d9bd904cfca52a0f7df9e75db2b53c4880aa378c01d38f30de32f5             3611 main/binary-amd64/Packages.gz
