@@ -104,6 +104,24 @@ Homepage: https://github.com/dqfc/bro-app
 Description: Chat, calls and screen sharing
  Bro app is chat, voice and video calls, and screen sharing for a small group.
 
+Package: bro-app
+Architecture: amd64
+Version: 0.3.2
+Priority: optional
+Section: net
+Maintainer: dqfc
+Installed-Size: 19119
+Depends: libc6 (>= 2.35), ca-certificates, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-pipewire, libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/bro-app_0.3.2_amd64.deb
+Size: 8464568
+MD5sum: 8b3c12b51d331e688e40db6d68a5b1b6
+SHA1: fc8482658d86baf1c1b1e4ba86544989dfbd2736
+SHA256: 9651ba4fade4d4bd86f31613d5b148b700eaead3ff939e49864b32cd52296a5c
+SHA512: 63e87b497e7371ea5201ccecacfd38cb457ce7191d9719f879b5c01580452947ebc83adec2d4cf40e6e69acb1f90fc4f94d7653629abb2a8620beee78cb6e313
+Homepage: https://github.com/dqfc/bro-app
+Description: Chat, calls and screen sharing
+ Bro app is chat, voice and video calls, and screen sharing for a small group.
+
 Package: lavendertracker
 Architecture: amd64
 Version: 1.1.0
