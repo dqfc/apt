@@ -194,6 +194,24 @@ Homepage: https://github.com/dqfc/bro-app
 Description: Chat, calls and screen sharing
  Bro app is chat, voice and video calls, and screen sharing for a small group.
 
+Package: bro-app
+Architecture: amd64
+Version: 0.4.3
+Priority: optional
+Section: net
+Maintainer: dqfc
+Installed-Size: 21250
+Depends: libc6 (>= 2.35), ca-certificates, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-pipewire, libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/bro-app_0.4.3_amd64.deb
+Size: 9793146
+MD5sum: 9ce95ef80d6359a0101df06f896bf8c7
+SHA1: afb42c1e4d56f3fb38f0d0778355c2f37498321a
+SHA256: 5d621a94b3e569ed7b9ed091eb2389c0bb714c07e6c89a7ca01209db4742ac83
+SHA512: 890fb0483633710f9136c13f881afefa5c4a6d89fcd039e44299d7798e11c5dc86addb87a9aeb9c1940338bfc2f8ae73cefbf92a1edcc2982ce251c63d2e1bfb
+Homepage: https://github.com/dqfc/bro-app
+Description: Chat, calls and screen sharing
+ Bro app is chat, voice and video calls, and screen sharing for a small group.
+
 Package: lavendertracker
 Architecture: amd64
 Version: 1.1.0
@@ -253,6 +271,24 @@ Homepage: https://github.com/dqfc/micbogle
 Description: Use your phone as a microphone
  Receives the microphone of a phone running Micbogle and offers it to other
  programs as a microphone.
+
+Package: micbogle
+Architecture: amd64
+Version: 1.1.4
+Priority: optional
+Section: sound
+Maintainer: dqfc <dqfc@users.noreply.github.com>
+Depends: libc6 (>= 2.34), libpulse0, libx11-6, libxtst6, libgtk-3-0 | libgtk-3-0t64
+Filename: pool/micbogle_1.1.4_amd64.deb
+Size: 1009400
+MD5sum: f4e166ab0b76869b9b1d5fe46451b21e
+SHA1: 0d3f5e3d7d03da26fa9c950d80e288cbffb1e95f
+SHA256: 6007785cc399f059e6be16ac12c26dab1d6ff101f17c140f91dbba321e6ffa2c
+SHA512: ab2e53166a640b923da3febc820cedd9a3b15ca801d95604d78c13eece9b9adf4d3dca53ed4ea98f1a334f0dc0161b785939bbecda8e6ee3cd4b9bb118a583e3
+Homepage: https://github.com/dqfc/micbogle
+Description: Use your phone as a microphone
+ Receives the microphone of a phone running Micbogle and offers it to other
+ programs as a microphone. The phone can also be a gamepad for mGBA.
 
 Package: orchard
 Architecture: amd64
